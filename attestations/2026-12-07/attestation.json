@@ -1,0 +1,81 @@
+{
+  "version": "1",
+  "day": "2026-12-07",
+  "algorithm": {
+    "leaf": "sha256(JSON.stringify([id, agent_id, endpoint_id, kind, ok, http_status, latency_ms, observed_at]))",
+    "node": "sha256(hex(left) + hex(right)); odd node duplicated",
+    "order": "observed_at asc, id asc",
+    "signature": "ed25519(sha256hex(canonical_json({version, day, root, count, issuer}))) base64url"
+  },
+  "count": 83999,
+  "root": "ef4a426f6bccc5b8113fdd22a72000e587f567f9f82e072a874894c7b55668ed",
+  "firstLeaf": "dc8bce84ec6d4623c29a89b13a43c5e90bf4bdd4b25e09087345e7184de38e6c",
+  "lastLeaf": "62fb5daf37ad1a2f3f0e5a986df48fc986abd0a788cbea0b01b44f10efb9c936",
+  "issuedAt": "2026-12-08T00:45:46.003Z",
+  "issuer": "https://wellknown.network",
+  "signature": "SaPBJlQHCeucLcvrT2Kq_x1RI4buPwBDHcAc6zLQey9330inRSi8WvrYpFUrj29x6WzlXHDEvSFcYMpy7WPfCA",
+  "keyId": "ed25519:ed0727963f243266",
+  "publicKey": "G5T88cf5J5GmJhmWKw9r0R4DlSch-h410kfQbYzD8b8",
+  "signedAt": "2026-12-08T00:45:46.003Z",
+  "signedFields": [
+    "version",
+    "day",
+    "root",
+    "count",
+    "issuer"
+  ],
+  "anchor": {
+    "log": "sigstore-rekor-v2",
+    "status": "anchored",
+    "logUrl": "https://log2025-1.rekor.sigstore.dev",
+    "logIndex": 237945448,
+    "entryId": "zxGZFVvd0FEmjR8WrFwMdcAJ9vtaY/QXf44Y1wUeP6A=:237945448",
+    "integratedAt": null,
+    "submittedAt": "2026-12-08T00:45:46.524Z",
+    "verifiedAt": "2026-12-08T00:45:49.449Z",
+    "timeClaim": "This log records no per-entry time. submittedAt and verifiedAt are Wellknown's clock, not the log's; the log vouches for inclusion at logIndex under the signed checkpoint, and for order relative to other entries, not for wall-clock time. An independent timestamp over the checkpoint is planned.",
+    "digest": "15e9c911f57613602a6cc06947f73755991013d7ee17849b2fb91cbc0145af57",
+    "signature": "MEQCIHdr2AGNylZtzHwSsaiwqBqst1WhIfY/YTFOyPQpcGM+AiA0aI5Wql8OCAXYUgC8pmU7LOaT9bDjRPNNOYw/js70Dw==",
+    "keyDetails": "PKIX_ECDSA_P256_SHA_256",
+    "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEr/2GvjOcQuac9ewvPVNSMaBf2WltMU61XoIdKQV0nPfPwtVL06yUTTYazqsyNZh4AbY9ttdEvOOV8ScJCE+6gQ==",
+    "checkpoint": "log2025-1.rekor.sigstore.dev\n237945460\ngq6U2SzUxoumaB6UVkSvUPMAhxioUenL07+fZ4w8Jpo=\n\n— log2025-1.rekor.sigstore.dev zxGZFZENFVnssFVhLrgGr51DdnertteoiU2r0JYxodkjjd8ikesd08C2AKhjj/AQP71mk01ztl8lj4wPaVItrA7uqwA=\n— witness.navigli.sunlight.geomys.org o+AP4gAAAABrF1M8IaZygpkk4LZx4S6vQwiqdqpiqpMMK9jJo3E6jgLnuOFpA2sCdj9DakZy+4wfk7XmqJvL3zUiZ2hQacjHAf8jCQ==\n— krabbel.ct.ipng.ch SxDb2AAAAABrF1M82pZtstphV6COdkY98CmR99MEXATKy0gPovBStCRqD9xGhUMx6I9b32tzTg8CqMmAdSXjwyL/CY5WoMnY46DFBw==\n— witness.stagemole.eu Z/euoAAAAABrF1M8MDTLsBL5wfAE3ABq1HtXDJoxRKO8AkbXx1Z6crU5bKdaJrs0rW05qhOPD8+ylRw78moxfe5oquvBhDAASR6WAg==\n— staging.witness.transparency.goog/ring-any-bells LhqNyQAAAABrF1M8W638oM6evg+NDu6lk9mPz8pHBRRYkUuCGCAuSqZ+HGyAn0wig4Hkw9IVUzVy4s7LxMX7vKXFIuoLWLuAO/rzAg==\n",
+    "inclusionProof": {
+      "kind": "hashedrekord",
+      "logId": "zxGZFVvd0FEmjR8WrFwMdcAJ9vtaY/QXf44Y1wUeP6A=",
+      "hashes": [
+        "rSWL7n2znlR4V9ZJItITU1+X1MKleGvmFbEGHYKPAw8=",
+        "X9EP0Z6Va5Vi5tHts2jh4ND4sPq2rIFxAfHP6xrkAnA=",
+        "D481xckEj/+Kmu4ZwdkhFeRSWCZDAFDm2Dr6SiLEDvA=",
+        "freXQ3ixg5MKKWeQMs3OzL4dLi6wmJNpnFAiOvx5gyw=",
+        "kteUXSH8EHg1AO4hLfafFg3gpSGJGaP1j7IpTlgvoyI=",
+        "Zk7GUK44IYHGMO8AaTKBmAsSPG7iO1cvFQgdUKroEVo=",
+        "MhU4stQad5t8NrdeKoI/MS+OXv7cpggnOTIrRROZ2tE=",
+        "JI98HDqPBrKPUlLeSntbw85bpT6ZlcHM8Auf0dXpEJ8=",
+        "88ntM3FN5TflsKkPMq1eJMKXhh6lnUMH0zBivFVj24U=",
+        "R4vBpWOp3S5/sSW240jPMuuQj8dvOPBDR6aR7td5EnE=",
+        "niR5j6ip9oVoL/SOBXlMgccGmpkgusE/2UiamnW+M0Y=",
+        "rV49Rc2KF38SNWViG3cbWaOM+9Grdm3/XuGrwEvNNtE=",
+        "oPjBrNSienHn/Wes+xrVXWtabdc4CBYmP4nrqtxXpjk=",
+        "CHGM0d/ShqW0Lh3dwa9qHVzL96dubo14ITgx6L8cafk=",
+        "8yjfYtHuRO9KQTR1QH9jIld19XOUP9gf9yMvACNfN0U=",
+        "zuvyeo6nBLfkRqBaWFAMq7VXg6REL/NZ8OodvslvLME=",
+        "dfIw5UpQDrySuhIKL/XbMVw0ZwWKPJUmYhf45oJW6bQ="
+      ],
+      "version": "0.0.2",
+      "logIndex": 237945448,
+      "rootHash": "gq6U2SzUxoumaB6UVkSvUPMAhxioUenL07+fZ4w8Jpo=",
+      "treeSize": 237945460,
+      "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjIiLCJraW5kIjoiaGFzaGVkcmVrb3JkIiwic3BlYyI6eyJoYXNoZWRSZWtvcmRWMDAyIjp7ImRhdGEiOnsiYWxnb3JpdGhtIjoiU0hBMl8yNTYiLCJkaWdlc3QiOiJGZW5KRWZWMkUyQXFiTUJwUi9jM1Zaa1FFOWZ1RjRTYkw3a2N2QUZGcjFjPSJ9LCJzaWduYXR1cmUiOnsiY29udGVudCI6Ik1FUUNJSGRyMkFHTnlsWnR6SHdTc2Fpd3FCcXN0MVdoSWZZL1lURk95UFFwY0dNK0FpQTBhSTVXcWw4T0NBWFlVZ0M4cG1VN0xPYVQ5YkRqUlBOTk9Zdy9qczcwRHc9PSIsInZlcmlmaWVyIjp7ImtleURldGFpbHMiOiJQS0lYX0VDRFNBX1AyNTZfU0hBXzI1NiIsInB1YmxpY0tleSI6eyJyYXdCeXRlcyI6Ik1Ga3dFd1lIS29aSXpqMENBUVlJS29aSXpqMERBUWNEUWdBRXIvMkd2ak9jUXVhYzlld3ZQVk5TTWFCZjJXbHRNVTYxWG9JZEtRVjBuUGZQd3RWTDA2eVVUVFlhenFzeU5aaDRBYlk5dHRkRXZPT1Y4U2NKQ0UrNmdRPT0ifX19fX19"
+    },
+    "algorithm": {
+      "document": "canonical_json({version, day, root, count, issuer}) — sorted keys, no whitespace, UTF-8",
+      "digest": "sha256(document), hex",
+      "signature": "ECDSA P-256 over sha256(document), DER, base64 — the key published as anchor.publicKey (DER SPKI, base64)",
+      "log": "Sigstore Rekor v2 hashedrekord v0.0.2; entry leaf = sha256(0x00 || canonicalizedBody); inclusion proof per RFC 6962 against the checkpoint root"
+    },
+    "attempts": 1,
+    "error": null,
+    "note": "The canonical attestation document is in a public append-only log Wellknown does not operate. The anchor proves the document was included at logIndex under a checkpoint the log signed, and cannot be altered or removed without breaking that proof; verify by rebuilding the document from the attestation, hashing it, checking the inclusion proof against the checkpoint, and the checkpoint against the log's published key. See timeClaim for what the timestamps mean."
+  },
+  "note": "Deterministic root, stored when first published and signed by the issuer key; recompute from the observation rows to verify. Anchored in a public transparency log Wellknown does not operate (see anchor)."
+}
