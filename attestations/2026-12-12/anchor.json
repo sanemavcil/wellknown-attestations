@@ -1,0 +1,133 @@
+{
+  "attestation": {
+    "version": "1",
+    "day": "2026-12-12",
+    "algorithm": {
+      "leaf": "sha256(JSON.stringify([id, agent_id, endpoint_id, kind, ok, http_status, latency_ms, observed_at]))",
+      "node": "sha256(hex(left) + hex(right)); odd node duplicated",
+      "order": "observed_at asc, id asc",
+      "signature": "ed25519(sha256hex(canonical_json({version, day, root, count, issuer}))) base64url"
+    },
+    "count": 84019,
+    "root": "116e53641d64f554125913ba7a625542175e5c1ee40a02965d30ec39b5906f79",
+    "firstLeaf": "d84d98c2a167e727eca61a25777396b63b122307f1a9b6680d6b54d334d3a54e",
+    "lastLeaf": "e76ca6f446377d869d199240485ec4169afd374754b416105708d4815e3fe089",
+    "issuedAt": "2026-12-13T00:33:48.704Z",
+    "issuer": "https://wellknown.network",
+    "signature": "FDXAcmpI0Ip_dAnomHM_bWvi2Nlbh7Is5thLy6BuO2YgogPSZk9QUA2SZh-JNh2MwYlLs8m8ypOt3N3g3J1UDQ",
+    "keyId": "ed25519:ed0727963f243266",
+    "publicKey": "G5T88cf5J5GmJhmWKw9r0R4DlSch-h410kfQbYzD8b8",
+    "signedAt": "2026-12-13T00:33:48.702Z",
+    "signedFields": [
+      "version",
+      "day",
+      "root",
+      "count",
+      "issuer"
+    ],
+    "anchor": {
+      "log": "sigstore-rekor-v2",
+      "status": "anchored",
+      "logUrl": "https://log2025-1.rekor.sigstore.dev",
+      "logIndex": 247571673,
+      "entryId": "zxGZFVvd0FEmjR8WrFwMdcAJ9vtaY/QXf44Y1wUeP6A=:247571673",
+      "integratedAt": null,
+      "submittedAt": "2026-12-13T00:33:50.024Z",
+      "verifiedAt": "2026-12-13T00:33:52.612Z",
+      "timeClaim": "This log records no per-entry time. submittedAt and verifiedAt are Wellknown's clock, not the log's; the log vouches for inclusion at logIndex under the signed checkpoint, and for order relative to other entries, not for wall-clock time. An independent timestamp over the checkpoint is planned.",
+      "digest": "24c5e2cea269836e4be768ea7da90beb0bb4dff51a965492424437a01a1f1a3e",
+      "signature": "MEUCIQCCDfHvvE3ZqVrlPNoP1qMuFFM0FS2yXWYJzeKRE+yWoQIgey3ka0KH3MryACkJUV9Of6WRgfn80K1OFMJ8H2SITHU=",
+      "keyDetails": "PKIX_ECDSA_P256_SHA_256",
+      "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEr/2GvjOcQuac9ewvPVNSMaBf2WltMU61XoIdKQV0nPfPwtVL06yUTTYazqsyNZh4AbY9ttdEvOOV8ScJCE+6gQ==",
+      "checkpoint": "log2025-1.rekor.sigstore.dev\n247571674\nz5aZV5gj3A0wK1YB0LlUJdw6nox0HibqBardPivX1A4=\n\n— log2025-1.rekor.sigstore.dev zxGZFUsU1SUGN3HQigHSS9oH0x4QXKgPxZrS0Hp1y7ptM9TgPhF19eXZU6unob0/ujLdl/yiQGw9XEpz/uJddPM/cgM=\n— staging.witness.transparency.goog/ring-any-bells LhqNyQAAAABrHefuvSIRrovBs1vQYknvSNcef+JG5XQ7RC5PRDBNbgh7NHvWB8YIEGNOg2IbwQ2h6ms0Y2S5G/V+HlIKAmrJizaBCQ==\n— krabbel.ct.ipng.ch SxDb2AAAAABrHefu5vDDYF1n+/6JR2zghksUjsXKBmcz6yriChKtOJ0zbk9oL7h22wMdXBagA+L70CVI4LKelPI/dlxa8nYOy60yAA==\n— witness.navigli.sunlight.geomys.org o+AP4gAAAABrHefvrXJBMHDSPLXO8VUn/vjILHgTrpAuUYDJ2pJerA2vffsCUHA3sKMY6YoUWydEmZ0ZogXfgLvO6UrXzAaT+kbBAw==\n— witness.stagemole.eu Z/euoAAAAABrHefvvhAbJQNGdQO+zjAv68vPKrrdCyd8l6+pFxPR2K+gyGHn51V7JcbhIwRoY2fpmWSpWtzE+PbLAzrL53EYJ3mVAQ==\n",
+      "inclusionProof": {
+        "kind": "hashedrekord",
+        "logId": "zxGZFVvd0FEmjR8WrFwMdcAJ9vtaY/QXf44Y1wUeP6A=",
+        "hashes": [
+          "/nFlj0aoQHSdX0pcECnP4njuxGEwMcgSYLmXZ06DsX4=",
+          "E/YRK7gR+XWyxTPo6FGVWYHOD6weukvnlBVQ0viAQZg=",
+          "0jXa7B9lDbPDrWFnaxb9DNWPWGKt2yKYOY6M32O+HAE=",
+          "w5vKnsscjUkGHSCz45NMTPhol5dNDbNrXBu2rY3kO6s=",
+          "Y37UgsInEWTeqrP2IhtxhRnck6vAiCp7Lr1QhGOvd18=",
+          "3f0zkf72HOf/xlkV0LNSp4/CftSmolW61S3VGu9Wbyg=",
+          "duVSWiTkNSqW6m94svOeVtnGtzZ0P/KjBuSdfQE2F9k=",
+          "aa0I7Tr25F5oVEeVCaAQcow4Q+UCMMWrY+GiV8c5GIY=",
+          "aCkPaD0Qco1uHYDTWDfNJ6RoG9sZWaGrLqaYgB2T5og=",
+          "K6nr3fCNwyc9anymQJTuLToRv+o+yL3v5toREEPMdE0=",
+          "gI32xlWR7n6IdCwimE8HkfpXk+GUU2CEuPBgnqo/mls=",
+          "8yjfYtHuRO9KQTR1QH9jIld19XOUP9gf9yMvACNfN0U=",
+          "zuvyeo6nBLfkRqBaWFAMq7VXg6REL/NZ8OodvslvLME=",
+          "dfIw5UpQDrySuhIKL/XbMVw0ZwWKPJUmYhf45oJW6bQ="
+        ],
+        "version": "0.0.2",
+        "logIndex": 247571673,
+        "rootHash": "z5aZV5gj3A0wK1YB0LlUJdw6nox0HibqBardPivX1A4=",
+        "treeSize": 247571674,
+        "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjIiLCJraW5kIjoiaGFzaGVkcmVrb3JkIiwic3BlYyI6eyJoYXNoZWRSZWtvcmRWMDAyIjp7ImRhdGEiOnsiYWxnb3JpdGhtIjoiU0hBMl8yNTYiLCJkaWdlc3QiOiJKTVhpenFKcGcyNUw1MmpxZmFrTDZ3dTAzL1VhbGxTU1FrUTNvQm9mR2o0PSJ9LCJzaWduYXR1cmUiOnsiY29udGVudCI6Ik1FVUNJUUNDRGZIdnZFM1pxVnJsUE5vUDFxTXVGRk0wRlMyeVhXWUp6ZUtSRSt5V29RSWdleTNrYTBLSDNNcnlBQ2tKVVY5T2Y2V1JnZm44MEsxT0ZNSjhIMlNJVEhVPSIsInZlcmlmaWVyIjp7ImtleURldGFpbHMiOiJQS0lYX0VDRFNBX1AyNTZfU0hBXzI1NiIsInB1YmxpY0tleSI6eyJyYXdCeXRlcyI6Ik1Ga3dFd1lIS29aSXpqMENBUVlJS29aSXpqMERBUWNEUWdBRXIvMkd2ak9jUXVhYzlld3ZQVk5TTWFCZjJXbHRNVTYxWG9JZEtRVjBuUGZQd3RWTDA2eVVUVFlhenFzeU5aaDRBYlk5dHRkRXZPT1Y4U2NKQ0UrNmdRPT0ifX19fX19"
+      },
+      "algorithm": {
+        "document": "canonical_json({version, day, root, count, issuer}) — sorted keys, no whitespace, UTF-8",
+        "digest": "sha256(document), hex",
+        "signature": "ECDSA P-256 over sha256(document), DER, base64 — the key published as anchor.publicKey (DER SPKI, base64)",
+        "log": "Sigstore Rekor v2 hashedrekord v0.0.2; entry leaf = sha256(0x00 || canonicalizedBody); inclusion proof per RFC 6962 against the checkpoint root"
+      },
+      "attempts": 1,
+      "error": null,
+      "note": "The canonical attestation document is in a public append-only log Wellknown does not operate. The anchor proves the document was included at logIndex under a checkpoint the log signed, and cannot be altered or removed without breaking that proof; verify by rebuilding the document from the attestation, hashing it, checking the inclusion proof against the checkpoint, and the checkpoint against the log's published key. See timeClaim for what the timestamps mean."
+    },
+    "note": "Deterministic root, stored when first published and signed by the issuer key; recompute from the observation rows to verify. Anchored in a public transparency log Wellknown does not operate (see anchor)."
+  },
+  "document": "{\"count\":84019,\"day\":\"2026-12-12\",\"issuer\":\"https://wellknown.network\",\"root\":\"116e53641d64f554125913ba7a625542175e5c1ee40a02965d30ec39b5906f79\",\"version\":\"1\"}",
+  "anchor": {
+    "log": "sigstore-rekor-v2",
+    "status": "anchored",
+    "logUrl": "https://log2025-1.rekor.sigstore.dev",
+    "logIndex": 247571673,
+    "entryId": "zxGZFVvd0FEmjR8WrFwMdcAJ9vtaY/QXf44Y1wUeP6A=:247571673",
+    "integratedAt": null,
+    "submittedAt": "2026-12-13T00:33:50.024Z",
+    "verifiedAt": "2026-12-13T00:33:52.612Z",
+    "timeClaim": "This log records no per-entry time. submittedAt and verifiedAt are Wellknown's clock, not the log's; the log vouches for inclusion at logIndex under the signed checkpoint, and for order relative to other entries, not for wall-clock time. An independent timestamp over the checkpoint is planned.",
+    "digest": "24c5e2cea269836e4be768ea7da90beb0bb4dff51a965492424437a01a1f1a3e",
+    "signature": "MEUCIQCCDfHvvE3ZqVrlPNoP1qMuFFM0FS2yXWYJzeKRE+yWoQIgey3ka0KH3MryACkJUV9Of6WRgfn80K1OFMJ8H2SITHU=",
+    "keyDetails": "PKIX_ECDSA_P256_SHA_256",
+    "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEr/2GvjOcQuac9ewvPVNSMaBf2WltMU61XoIdKQV0nPfPwtVL06yUTTYazqsyNZh4AbY9ttdEvOOV8ScJCE+6gQ==",
+    "checkpoint": "log2025-1.rekor.sigstore.dev\n247571674\nz5aZV5gj3A0wK1YB0LlUJdw6nox0HibqBardPivX1A4=\n\n— log2025-1.rekor.sigstore.dev zxGZFUsU1SUGN3HQigHSS9oH0x4QXKgPxZrS0Hp1y7ptM9TgPhF19eXZU6unob0/ujLdl/yiQGw9XEpz/uJddPM/cgM=\n— staging.witness.transparency.goog/ring-any-bells LhqNyQAAAABrHefuvSIRrovBs1vQYknvSNcef+JG5XQ7RC5PRDBNbgh7NHvWB8YIEGNOg2IbwQ2h6ms0Y2S5G/V+HlIKAmrJizaBCQ==\n— krabbel.ct.ipng.ch SxDb2AAAAABrHefu5vDDYF1n+/6JR2zghksUjsXKBmcz6yriChKtOJ0zbk9oL7h22wMdXBagA+L70CVI4LKelPI/dlxa8nYOy60yAA==\n— witness.navigli.sunlight.geomys.org o+AP4gAAAABrHefvrXJBMHDSPLXO8VUn/vjILHgTrpAuUYDJ2pJerA2vffsCUHA3sKMY6YoUWydEmZ0ZogXfgLvO6UrXzAaT+kbBAw==\n— witness.stagemole.eu Z/euoAAAAABrHefvvhAbJQNGdQO+zjAv68vPKrrdCyd8l6+pFxPR2K+gyGHn51V7JcbhIwRoY2fpmWSpWtzE+PbLAzrL53EYJ3mVAQ==\n",
+    "inclusionProof": {
+      "kind": "hashedrekord",
+      "logId": "zxGZFVvd0FEmjR8WrFwMdcAJ9vtaY/QXf44Y1wUeP6A=",
+      "hashes": [
+        "/nFlj0aoQHSdX0pcECnP4njuxGEwMcgSYLmXZ06DsX4=",
+        "E/YRK7gR+XWyxTPo6FGVWYHOD6weukvnlBVQ0viAQZg=",
+        "0jXa7B9lDbPDrWFnaxb9DNWPWGKt2yKYOY6M32O+HAE=",
+        "w5vKnsscjUkGHSCz45NMTPhol5dNDbNrXBu2rY3kO6s=",
+        "Y37UgsInEWTeqrP2IhtxhRnck6vAiCp7Lr1QhGOvd18=",
+        "3f0zkf72HOf/xlkV0LNSp4/CftSmolW61S3VGu9Wbyg=",
+        "duVSWiTkNSqW6m94svOeVtnGtzZ0P/KjBuSdfQE2F9k=",
+        "aa0I7Tr25F5oVEeVCaAQcow4Q+UCMMWrY+GiV8c5GIY=",
+        "aCkPaD0Qco1uHYDTWDfNJ6RoG9sZWaGrLqaYgB2T5og=",
+        "K6nr3fCNwyc9anymQJTuLToRv+o+yL3v5toREEPMdE0=",
+        "gI32xlWR7n6IdCwimE8HkfpXk+GUU2CEuPBgnqo/mls=",
+        "8yjfYtHuRO9KQTR1QH9jIld19XOUP9gf9yMvACNfN0U=",
+        "zuvyeo6nBLfkRqBaWFAMq7VXg6REL/NZ8OodvslvLME=",
+        "dfIw5UpQDrySuhIKL/XbMVw0ZwWKPJUmYhf45oJW6bQ="
+      ],
+      "version": "0.0.2",
+      "logIndex": 247571673,
+      "rootHash": "z5aZV5gj3A0wK1YB0LlUJdw6nox0HibqBardPivX1A4=",
+      "treeSize": 247571674,
+      "canonicalizedBody": "eyJhcGlWZXJzaW9uIjoiMC4wLjIiLCJraW5kIjoiaGFzaGVkcmVrb3JkIiwic3BlYyI6eyJoYXNoZWRSZWtvcmRWMDAyIjp7ImRhdGEiOnsiYWxnb3JpdGhtIjoiU0hBMl8yNTYiLCJkaWdlc3QiOiJKTVhpenFKcGcyNUw1MmpxZmFrTDZ3dTAzL1VhbGxTU1FrUTNvQm9mR2o0PSJ9LCJzaWduYXR1cmUiOnsiY29udGVudCI6Ik1FVUNJUUNDRGZIdnZFM1pxVnJsUE5vUDFxTXVGRk0wRlMyeVhXWUp6ZUtSRSt5V29RSWdleTNrYTBLSDNNcnlBQ2tKVVY5T2Y2V1JnZm44MEsxT0ZNSjhIMlNJVEhVPSIsInZlcmlmaWVyIjp7ImtleURldGFpbHMiOiJQS0lYX0VDRFNBX1AyNTZfU0hBXzI1NiIsInB1YmxpY0tleSI6eyJyYXdCeXRlcyI6Ik1Ga3dFd1lIS29aSXpqMENBUVlJS29aSXpqMERBUWNEUWdBRXIvMkd2ak9jUXVhYzlld3ZQVk5TTWFCZjJXbHRNVTYxWG9JZEtRVjBuUGZQd3RWTDA2eVVUVFlhenFzeU5aaDRBYlk5dHRkRXZPT1Y4U2NKQ0UrNmdRPT0ifX19fX19"
+    },
+    "algorithm": {
+      "document": "canonical_json({version, day, root, count, issuer}) — sorted keys, no whitespace, UTF-8",
+      "digest": "sha256(document), hex",
+      "signature": "ECDSA P-256 over sha256(document), DER, base64 — the key published as anchor.publicKey (DER SPKI, base64)",
+      "log": "Sigstore Rekor v2 hashedrekord v0.0.2; entry leaf = sha256(0x00 || canonicalizedBody); inclusion proof per RFC 6962 against the checkpoint root"
+    },
+    "attempts": 1,
+    "error": null,
+    "note": "The canonical attestation document is in a public append-only log Wellknown does not operate. The anchor proves the document was included at logIndex under a checkpoint the log signed, and cannot be altered or removed without breaking that proof; verify by rebuilding the document from the attestation, hashing it, checking the inclusion proof against the checkpoint, and the checkpoint against the log's published key. See timeClaim for what the timestamps mean."
+  },
+  "mirroredFrom": "https://wellknown.network/api/v1/attestations/daily/2026-12-12/anchor",
+  "note": "A verbatim copy of the anchor endpoint's response at the time of mirroring, kept outside Wellknown so verification does not depend on it. Verify exactly as that endpoint describes."
+}
